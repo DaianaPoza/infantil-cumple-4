@@ -1,0 +1,26 @@
+.app-shell {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  justify-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.details-section {
+  width: min(70rem, 100%);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.125rem;
+}
+
+@media (max-width: 47.5rem) {
+  .app-shell {
+    padding: 0.75rem;
+  }
+
+  .details-section {
+    width: min(26.875rem, 100%);
+    grid-template-columns: 1fr;
+  }
+}
